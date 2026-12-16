@@ -10,9 +10,14 @@ extraction and configuring processing pipelines.
 | DJI Mini 2 | FC7303 | [link](./images/dji-mini-2.jpeg)
 | DJI Mini 4 Pro | FC8482 | [link](./images/dji-mini-4-pro.jpeg)
 | DJI Mini 5 Pro | FC9313 | [link](./images/dji-mini-5-pro.jpeg)
+| Potensic Atom 1 | Atom | [link](./images/potensic-atom-1.jpeg)
 | Potensic Atom 3 | ATOM 3 | [link](./images/potensic-atom-3.jpeg)
 | DJI Mavic 3T Advanced | M3TA | [link](./images/dji-mavic-3ta.jpeg)
-| Holy Stone HS156 | (none in EXIF) | [link](./images/holy-stone-hs156.jpeg)
+| Holy Stone HS156 | (none in EXIF) [^hs156] | [link](./images/holy-stone-hs156.jpeg)
+
+[^hs156]: The drone leaves make and model blank, and doesn't write GPS. The GPS
+    here was added later from its Wi-Fi telemetry, using
+    [re-hs156](https://github.com/yuiseki/re-hs156).
 
 ## OpenSfM Brown Distortion Figures
 
