@@ -12,6 +12,7 @@ extraction and configuring processing pipelines.
 | DJI Mini 5 Pro | FC9313 | [link](./images/dji-mini-5-pro.jpeg)
 | Potensic Atom 3 | ATOM 3 | [link](./images/potensic-atom-3.jpeg)
 | DJI Mavic 3T Advanced | M3TA | [link](./images/dji-mavic-3ta.jpeg)
+| Holy Stone HS156 | (none in EXIF) | [link](./images/holy-stone-hs156.jpeg)
 
 ## OpenSfM Brown Distortion Figures
 
